@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Bloquear formulários de contato
+Disallow: /forms/
+
+# Sitemap
+Sitemap: https://www.luminaplanosfunerarios.com.br/sitemap.xml
